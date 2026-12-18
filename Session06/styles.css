@@ -1,0 +1,118 @@
+/* START border-box fix */
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+/* END border-box fix */
+
+body {
+	background-color: #ccc;
+	padding: 0px;
+	margin: 0px;
+}
+
+div.container {
+  width: 90%;
+  margin: 0px auto;
+  background-color: seagreen;
+}
+
+header, nav, main, aside, footer {
+	padding: 15px;
+}
+
+header {
+  background-color: skyblue;
+}
+
+/* START NAV STYLES */
+nav {
+	background-color: cadetblue;
+	position: sticky;
+	top: 0;
+	z-index: 999;
+}
+
+nav ul {
+	padding: 0px;
+	margin: 0px;
+}
+nav ul li {
+	display: inline-block;
+	background-color: #fff;
+	width: 100px;
+	text-align: center;
+	padding: 10px 0px;
+	margin: 0px 20px 0px 0px;
+	border: solid 1px #000;
+}
+/* END NAV STYLES */
+
+main {
+  background-color: slategray;
+  float:left;
+  width: 70%;
+}
+
+main div.description img.thumbnail {
+	width: 100px;
+	border: solid 10px #000;
+	float: left;
+	margin: 0px 15px 5px 0px;
+}
+
+main div.description {
+  margin-bottom: 40px;
+  /* border: solid 10px #000; */
+}
+
+div.buttonAbsolute {
+	background-color: yellow;
+	position: absolute;
+	top: 2px;
+	right:150px;
+	padding: 20px;
+	border-radius: 125px;
+	z-index: 4;
+	opacity: 0.6;
+	width: 130px;
+	text-align: center;
+	
+}
+
+div.buttonAbsolute2 {
+	background-color: orange;
+	position: absolute;
+	top: 2px;
+	right:260px;
+	border-radius: 200px;
+	padding: 20px;
+	z-index: 3;
+	width: 100px;
+	height: 100px;
+	text-align: center;
+}
+
+/* VIEW GALLERY BUTTON */
+div.buttonRelative {
+	background-color: yellow;
+	position: relative;
+	left: 15px;
+	width: 170px;
+	padding: 20px;
+	z-index: 998;
+}
+
+aside {
+  background-color: seagreen;
+  float:left;
+  width: 30%;
+}
+footer {
+  background-color: darkslateblue;
+  float: none;
+  clear:both;
+}
