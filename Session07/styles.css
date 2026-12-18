@@ -1,0 +1,137 @@
+/* START border-box fix */
+html {
+  box-sizing: border-box;
+}
+
+/* asterisk (*) symbol represents the universal selector. Its primary function is to select all elements of any type within the document. */
+
+/* :before is a pseudo-element used to insert content before the actual content of a selected element. It creates a "virtual" first child within the element, allowing you to style and add content that isn't directly present in your HTML markup. */
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/* END border-box fix */
+
+body {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  /*  set max width of .container but display body as flex and center it's contents */
+  justify-content: center;
+  /*  this centers the contents of the body like .container */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-transform: uppercase;
+}
+
+/* Add padding to all of the .container child elements */
+.container>* {
+  padding: 20px;
+}
+
+.container {
+  color: white;
+  display: flex;
+  /* use flex box */
+  flex-wrap: wrap;
+  /* wrap */
+  
+  /* shrink but don't grow bigger than max-width */
+  max-width: 1000px;
+}
+
+header {
+  background: rgb(243, 111, 17);
+  flex: 1 0 100%;
+  /* grow on, shrink off, span width of browser */
+  order: 1;
+  /* display order regardless of html structure */
+
+  /* POSITION STICKY */
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  color: rgb(49, 238, 245);
+}
+
+main {
+  background: rgb(144, 169, 17);
+  flex: 1 1 500px;
+  order: 3;
+  color: #c81616;
+}
+
+main a {
+  color: #c81616;
+}
+
+main img.icon {
+  width: 100px;
+  float: left;
+  margin-right: 20px;
+}
+
+
+nav {
+  background: rgb(49, 238, 245);
+  flex: 1 0 200px;
+  /* grow but do not shrink less than basis */
+  order: 2;
+  color: darkslateblue;
+}
+
+/* START NAV LINK STYLING */
+
+nav a {
+  color: #c81616;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: rgb(4, 4, 4);  
+}
+
+nav ul, nav li {
+  margin: 0px;
+  padding: 0px;
+}
+
+ul li {
+  list-style-type: none;
+        border: solid #000 1px;
+        margin: 10px 0px;
+        background-color: #fff;
+        padding: 4px;
+        max-width: 150px;
+}
+
+ul li:hover {
+  list-style-type: none;
+
+        background-color: #f0ff23;
+
+}
+
+aside {
+  background: rgb(224, 37, 8);
+  flex: 1 0 200px;
+  /* grow but do not shrink less than basis */
+  order: 4;
+   color: rgb(243, 111, 17);
+}
+
+footer {
+  background: darkslateblue;
+  flex: 1 0 100%;
+  /* grow on, shrink off, span width of browser */
+  order: 5;
+   color: rgb(144, 169, 17);
+}
