@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>First jQuery-Enabled Page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
+    
+    
+    
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <h1>jQuery Example: Inserting Content on document load using "append" method.</h1>
+    <div id="content">
+        <!-- jQuery will append this content -->
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script type="text/javascript">
+        // jQuery Example: Inserting Content on document load using "append" method
+        $("document").ready(function () {
+            $("#content").append("<p>Using the Append feature to add p5*js interactive animations to page</p>");
+        });
+
+    </script>
+    <script src="sketch.js"></script>
+</body>
+
+</html>
